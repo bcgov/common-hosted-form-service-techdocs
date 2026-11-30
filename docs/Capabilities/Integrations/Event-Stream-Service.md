@@ -84,7 +84,7 @@ Using wildcards a consumer could listen for events on a specific form id or a sp
 - `PUBLIC.forms.schema.published.<form id>`
 - `PUBLIC.forms.schema.unpublished.<form id>`
 - `PUBLIC.forms.submission.created.<form id>`
-- `PUBLIC.forms.submission.modified.<form id>`
+- `PUBLIC.forms.submission.updated.<form id>`
 - `PUBLIC.forms.submission.deleted.<form id>`
 
 More events to come.
@@ -99,7 +99,7 @@ Other metadata will be provided as needed per type and only if the data is *NOT*
 | `source` | `chefs` - where did this event originate? |
 | `domain` | `forms` - top level classification for event |
 | `class` | `submission` or `schema` - secondary classification for event |
-| `type` | `created`, `deleted`, `modified` - tertiary classification for event |
+| `type` | `created`, `deleted`, `updated` - tertiary classification for event |
 | `formId` | uuid - CHEFS form id. Form that originates the event |
 | `formVersionId` | uuid - CHEFS form version id. Only if value exists at time of event. |
 | `submissionId` | uuid - CHEFS submission id. Only applies for `submission` class events. |
